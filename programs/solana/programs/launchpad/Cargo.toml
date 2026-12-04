@@ -1,0 +1,22 @@
+[package]
+name = "launchpad"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Anchor wrapper around launchpad-curve. Build with Anchor on devnet only."
+publish = false
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "launchpad"
+
+[features]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+cpi = ["no-entrypoint"]
+default = []
+
+[dependencies]
+anchor-lang = "0.30.1"
+launchpad-curve = { path = "../../curve" }
