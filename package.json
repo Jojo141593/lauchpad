@@ -1,0 +1,17 @@
+{
+  "name": "lauchpad",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "test": "npm test --workspaces --if-present",
+    "dev": "npm run dev -w @lauchpad/web",
+    "test:rust": "cargo test --manifest-path programs/solana/Cargo.toml",
+    "test:bnb": "forge test --root contracts/bnb"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
